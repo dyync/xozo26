@@ -796,6 +796,8 @@ async def fndocker(request: Request):
                 print(f'  * ! * ! *  stopping all image containers stopped! -> {res_stop_image_container}')
 
                 
+
+                
                 print(f' * ! * ! * starting requested container .... ({req_data["vllmcontainer"]}) .....  ')
                 req_container = client.containers.get(req_data["vllmcontainer"])
                 print(f' * ! * ! * found   req_container: {req_container} ')
